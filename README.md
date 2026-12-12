@@ -1,32 +1,31 @@
 
-# 👨‍💻 StepanDev
+# 👋 Hi, I'm StepanDev!
 
-### Начинающий разработчик приложений
+### 💻 Beginner Developer | Future AI Engineer
 
-Привет! Я Степан, начинающий разработчик. Создаю собственные приложения и изучаю программирование.
+🚀 I'm learning programming and building my own applications.
 
-## 🚀 Мои проекты
+- 🛠️ Currently working on **My Monets** and **My Taske**
+- 🐍 Learning Python
+- 🌐 Interested in Web Development
+- 🤖 My goal is to become an AI Engineer
 
-### 💰 My Monets 2.0
-Моё приложение для управления личными финансами.
-- Учёт доходов и расходов
-- Финансовая статистика
-- Современный интерфейс
+### 💻 Tech Stack
 
-### 📋 My Task
-Приложение для управления задачами.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 📋 My Task 2.0
-Улучшенная версия приложения для планирования дел.
+### 🚀 My Projects
 
-## 🛠️ Технологии
-- HTML
-- CSS
-- JavaScript
-- GitHub Pages
+- 💰 My Monets — Personal finance application
+- 📋 My Taske — Task management application
 
-## 🎯 Моя цель
-Стать профессиональным разработчиком и создавать полезные приложения.
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=StepanDev&show_icons=true&theme=tokyonight)
 
 ---
-⭐ Спасибо за посещение моего профиля!
+
+⭐ Thanks for visiting my profile!
